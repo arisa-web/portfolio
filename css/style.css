@@ -1,0 +1,178 @@
+@charset "UTF-8";
+/* ここからリセットCSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+body {
+  font-family: "メイリオ", "游ゴシック", "Yu Gothic", sans-serif;
+  color: #333;
+}
+
+section {
+  padding: 60px 0;
+}
+
+/* 見出しのスタイル */
+h1 {
+  font-size: 2em;
+}
+
+h2 {
+  font-family: "Arial", sans-serif;
+  font-weight: bold;
+  color: #333;
+  font-size: 2.4rem;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+a {
+  text-decoration: none;
+}
+/* ヘッダー全体 */
+header {
+  background: #f8f9fa;
+  padding: 16px 0;
+}
+
+/* ヘッダー内のレイアウト用コンテナ */
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ロゴ */
+header h1 {
+  font-size: 2rem;
+  color: #0077cc;
+  margin: 0;
+}
+
+/* ナビゲーションのリスト全体 */
+header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+/* ナビゲーションの2番目以降の項目 */
+header nav ul li + li {
+  margin-left: 24px;
+}
+
+/* ナビゲーションのリンク */
+header nav ul li a {
+  color: #333;
+  transition: color 0.3s;
+}
+
+/* ホバー時 */
+header nav ul li a:hover {
+  color: #0077cc;
+}
+
+/* メインコンテンツ */
+
+/* ヒーローエリア */
+#hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+#hero h2 {
+  font-size: 2.5rem; /* 文字の大きさを基準の3倍に */
+}
+
+#hero img {
+  width: 300px; /* 横幅を300pxに指定 */
+  height: auto; /* 高さは自動調整 */
+  border-radius: 16pxs; /* 角を16px分丸くする */
+}
+
+#about p {
+  line-height: 1.8; /* 行の高さを文字の1.8倍に。行間が広がる */
+}
+
+/* Worksセクション */
+.works-grid {
+  /* HTMLで実績カードを囲んでいるdivなどを指定 */
+  display: grid; /* グリッドレイアウトを適用する宣言 */
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Worksセクションの個々のカード */
+.works-grid article {
+  border: 1px solid #ddd; /* 薄い灰色の枠線を追加 */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* ふんわりとした影を追加 */
+  padding: 16px; /* これを追加！ カードの内側に16pxの余白を作成 */
+}
+
+.works-grid article img {
+  width: 100%; /* 親要素の幅いっぱいに広がる */
+  height: auto; /* 高さは自動調整 */
+}
+
+.works-grid article img {
+  width: 100%;
+  height: auto;
+}
+
+.works-grid article h3 {
+  font-size: 1.2rem;
+  margin-top: 12px;
+  margin-bottom: 8px;
+}
+
+.works-grid article p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+#contact {
+  text-align: center; /* 中のテキストやボタンなどをまとめて中央揃え */
+}
+
+.button {
+  background-color: #007bff; /* 背景色を青に */
+  color: #ffffff; /* 文字色を白に */
+  text-decoration: none; /* aタグの下線を消す */
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+footer {
+  background-color: #333333; /* 背景色をダークグレーに */
+  color: #ffffff; /* 文字色を白に */
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+#about,
+#works,
+#contact {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
